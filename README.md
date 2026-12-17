@@ -1,4 +1,4 @@
-# Placeholder Name - Portfolio
+# Idzi Moncada - Portfolio
 
 Minimalist static portfolio hosted on GitHub Pages.
 
